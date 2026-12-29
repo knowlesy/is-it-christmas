@@ -11,8 +11,8 @@ on:
         required: false
         type: string
   schedule:
-    # 09:00 UTC = 09:00 Europe/London (GMT) throughout December, Dec 1–25 only
-    - cron: "0 9 1-25 12 *"
+    # 08:17 UTC = 08:17 Europe/London (GMT) throughout December, Dec 1–25 only
+    - cron: "17 8 1-25 12 *"
 
 permissions:
   contents: read

@@ -13,7 +13,7 @@ A minimalist webpage and daily RSS 2.0 feed inspired by `isitchristmas.com`, bui
 
 1. Push this repository to `https://github.com/knowlesy/is-it-christmas`.
 2. In GitHub, open **Settings → Pages** and set **Source** to **GitHub Actions**.
-3. The workflow in `.github/workflows/pages.yml` automatically deploys on push to `main` and runs on a schedule at `09:00 UTC` (= `09:00 UK GMT`) on **December 1–25 only** (25 runs/year).
+3. The workflow in `.github/workflows/pages.yml` automatically deploys on push to `main` and runs on a schedule at `08:17 UTC` (= `08:17 UK GMT`, off the top of the hour so GitHub's queue is less likely to delay it past 09:00) on **December 1–25 only** (25 runs/year).
 
 > **Note on GitHub Actions minutes**: Because `knowlesy/is-it-christmas` is a **public** repository, GitHub Actions usage is free and does not consume your personal free-tier private repo minutes.
 
